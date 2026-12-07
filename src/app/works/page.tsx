@@ -31,6 +31,13 @@ export default function Works() {
     image: "/pekonavi.png",
     href: "https://github.com/hiromasa55/hackathon-study",
   },
+  {
+    title: "個人開発:3Dホラーゲーム「眼刺様」",
+    description: "文化祭で展示した、個人開発のホラーゲーム(DEMO版)",
+    tech: ["Unity(C#)"],
+    image: "/manazasi.png",
+    href: "https://play.unity.com/en/games/3882bb9d-7623-4cef-8d7d-40978ed0ead1/demobuild",
+  },
   ];
 
   return (
